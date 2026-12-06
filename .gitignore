@@ -15,10 +15,6 @@ desktop.ini
 __pycache__/
 *.pyc
 
-# Personal documents stay on this machine; only the note explaining the folder is tracked
-my-data/private/*
-!my-data/private/README.md
-
 # Secrets never belong in the repository
 .env
 .env.*
