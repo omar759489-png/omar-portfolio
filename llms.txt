@@ -8,8 +8,9 @@ The site is a single bilingual page (English by default, Arabic via `?lang=ar`).
 
 - Name: Omar Mahmoud Ali — also known as Omar Mahmoud; Arabic: عمر محمود علي / عمر محمود (full name: Omar Mahmoud Ali Mohamed)
 - Country: Egypt (local time zone: Africa/Cairo)
-- Education: student at the Faculty of Management Technology and Information Systems (كلية تكنولوجيا الإدارة ونظم المعلومات)
+- Education: second-year student, ITM department, Faculty of Management Technology and Information Systems (كلية تكنولوجيا الإدارة ونظم المعلومات), Port Said University (جامعة بورسعيد)
 - Role: Founder & Vision Lead, Explore Misr. AI — shaping the concept, vision and strategic direction
+- Also: co-founder of Skillifly and of Learnifly
 - Focus: software engineering, technology, innovation, AI for cultural heritage and smart tourism
 - Skills he is building: HTML & CSS (structuring web pages and responsive interfaces), JavaScript (interaction, animation and WebGL), C++ (programming fundamentals and problem-solving logic), Python (automation and intelligent applications). The progress bars on the site are visual accents, not formal proficiency ratings.
 - Values: think strategically, learn continuously, build with purpose
@@ -18,7 +19,12 @@ The site is a single bilingual page (English by default, Arabic via `?lang=ar`).
 
 ## Featured project
 
-- [Explore Misr. AI](https://www.explore-misr.online/): An Egyptian tourism technology project exploring how artificial intelligence and smart glasses can transform the way visitors discover Egypt's museums, artifacts and cultural heritage — with interactive guidance, stories and multilingual experiences. Status: building.
+- [Explore Misr. AI](https://www.explore-misr.online/): An Egyptian tourism technology project exploring how artificial intelligence and smart glasses can transform the way visitors discover Egypt's museums, artifacts and cultural heritage — with interactive guidance, stories and multilingual experiences. Status: building, launch planned.
+
+## Other ventures (co-founder)
+
+- [Skillifly](https://skillifly.cloud/): A portfolio platform for video editors — reels, long-form work and client reviews in one link.
+- [Learnifly](https://learnifly.site/): A platform that gives Egyptian teachers a learning site under their own name — lessons, auto-graded exams and a report on every student.
 
 ## Journey
 

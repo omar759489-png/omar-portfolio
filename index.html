@@ -91,7 +91,7 @@
         "description": "Passionate about software engineering, innovation, and building technology-driven ideas. Founder & Vision Lead of Explore Misr. AI.",
         "nationality": { "@type": "Country", "name": "Egypt" },
         "worksFor": { "@id": "https://www.omar-mahmoud.site/#explore-misr" },
-        "affiliation": { "@type": "EducationalOrganization", "name": "Faculty of Management Technology and Information Systems", "alternateName": "كلية تكنولوجيا الإدارة ونظم المعلومات" },
+        "affiliation": { "@type": "EducationalOrganization", "name": "Faculty of Management Technology and Information Systems", "alternateName": "كلية تكنولوجيا الإدارة ونظم المعلومات", "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Port Said University", "alternateName": "جامعة بورسعيد" } },
         "knowsAbout": ["Software Engineering", "Artificial Intelligence", "Smart Tourism", "HTML", "CSS", "JavaScript", "C++", "Python", "Egyptian Cultural Heritage"],
         "knowsLanguage": ["en", "ar"],
         "sameAs": [
@@ -106,6 +106,23 @@
         "name": "Explore Misr. AI",
         "url": "https://www.explore-misr.online/",
         "description": "An Egyptian tourism technology project exploring how artificial intelligence and smart glasses can transform the way visitors discover Egypt's museums, artifacts and cultural heritage.",
+        "founder": { "@id": "https://www.omar-mahmoud.site/#omar" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.omar-mahmoud.site/#skillifly",
+        "name": "Skillifly",
+        "url": "https://skillifly.cloud/",
+        "description": "A portfolio platform for video editors: reels, long-form work and client reviews in one link.",
+        "founder": { "@id": "https://www.omar-mahmoud.site/#omar" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.omar-mahmoud.site/#learnifly",
+        "name": "Learnifly",
+        "alternateName": "ليرنيفلاي",
+        "url": "https://learnifly.site/",
+        "description": "A platform that gives Egyptian teachers a learning site under their own name, with lessons, auto-graded exams and student reports.",
         "founder": { "@id": "https://www.omar-mahmoud.site/#omar" }
       },
       {
@@ -382,6 +399,29 @@
             </a>
           </div>
         </article>
+
+        <!-- The two platforms Omar co-founded: each card is one link to the live product. -->
+        <div class="ventures">
+          <p class="eyebrow" data-reveal><span class="dot"></span><span data-i18n="venturesLabel">Also co-founding</span></p>
+          <ul class="ventures__list">
+            <li data-reveal>
+              <a class="venture" href="https://skillifly.cloud/" target="_blank" rel="noopener noreferrer" data-cursor="cursorVisit">
+                <span class="venture__top mono"><span>01</span><span data-i18n="coFounder">Co-founder</span></span>
+                <h3 class="venture__name">Skilli<em>fly</em></h3>
+                <p class="venture__desc" data-i18n="skilliflyDesc">A portfolio platform for video editors — reels, long-form work, and client reviews in one link that wins clients.</p>
+                <span class="venture__foot"><span class="venture__url mono" dir="ltr">skillifly.cloud</span><span class="venture__icon"><svg class="icon"><use href="#i-arrow"/></svg></span></span>
+              </a>
+            </li>
+            <li data-reveal>
+              <a class="venture" href="https://learnifly.site/" target="_blank" rel="noopener noreferrer" data-cursor="cursorVisit">
+                <span class="venture__top mono"><span>02</span><span data-i18n="coFounder">Co-founder</span></span>
+                <h3 class="venture__name">Learni<em>fly</em></h3>
+                <p class="venture__desc" data-i18n="learniflyDesc">A platform that gives Egyptian teachers a learning site under their own name — lessons, auto-graded exams, and a report on every student.</p>
+                <span class="venture__foot"><span class="venture__url mono" dir="ltr">learnifly.site</span><span class="venture__icon"><svg class="icon"><use href="#i-arrow"/></svg></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 

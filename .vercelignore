@@ -1,3 +1,6 @@
 # Source pictures for the living portrait: only the converted .webp files are served
 assets/img/face/src
 tools
+
+# Personal information folder: reference material, not part of the website
+my-data

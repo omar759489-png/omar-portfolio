@@ -128,14 +128,14 @@ ul, ol { padding: 0; list-style: none; }
   line-height: .95; letter-spacing: -.045em; font-weight: 700;
   text-wrap: balance;
 }
-:is(.title, .hero__headline, .contact__title, .step h3, .project__title, .skill h3) em {
+:is(.title, .hero__headline, .contact__title, .step h3, .project__title, .skill h3, .venture__name) em {
   font-family: var(--serif); font-style: italic; font-weight: 400;
   letter-spacing: -.015em; color: var(--gold);
 }
 /* Metallic gold with a slow shine. Split headings get it per word (the em itself stays a plain colour
    so moving words never leave a ghost behind). */
 .gold-text,
-:is(.hero__headline, .step h3, .project__title, .skill h3) em,
+:is(.hero__headline, .step h3, .project__title, .skill h3, .venture__name) em,
 [data-split-words] em .wi,
 .marquee__band--dark .marquee__group span {
   background: var(--gold-grad); background-size: 240% 100%;
@@ -680,6 +680,34 @@ ul, ol { padding: 0; list-style: none; }
 .project__role-mark { color: var(--gold); font-size: 24px; line-height: 1; }
 .project__role p:last-child { font-weight: 600; }
 
+/* Other ventures: link cards under the featured project. Flexbox wraps them to one column on phones. */
+.ventures { margin-top: clamp(56px, 8vw, 112px); padding-top: clamp(32px, 4vw, 52px); border-top: 1px solid var(--line); }
+.ventures__list { display: flex; flex-wrap: wrap; gap: 16px; }
+.ventures__list li { flex: 1 1 300px; display: flex; }
+.venture {
+  position: relative; flex: 1; display: flex; flex-direction: column; gap: 14px;
+  min-height: 250px; padding: 26px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--line);
+  transition: transform .6s var(--ease-out), border-color .6s var(--ease-out), box-shadow .8s var(--ease-out);
+}
+.venture:focus-visible { border-radius: var(--radius); }
+.venture__top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: auto; padding-bottom: 28px; color: var(--muted); font-size: 11.5px; }
+.venture__name { font-size: clamp(36px, 3.8vw, 58px); line-height: 1; letter-spacing: -.04em; font-weight: 800; direction: ltr; text-align: start; }
+[dir="rtl"] .venture__name { text-align: right; }
+.venture__desc { color: var(--muted); font-size: clamp(16px, 1.2vw, 18px); line-height: 1.65; max-width: 46ch; }
+.venture__foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; padding-top: 18px; border-top: 1px solid var(--line); }
+.venture__url { color: var(--text); }
+.venture__icon {
+  width: 42px; height: 42px; flex: none; border-radius: 50%;
+  display: grid; place-items: center; font-size: 18px;
+  border: 1px solid var(--line-strong);
+  transition: transform .6s var(--ease-out), background .6s, color .6s, border-color .6s;
+}
+@media (hover: hover) {
+  .venture:hover { transform: translateY(-6px); border-color: var(--gold-line); box-shadow: 0 30px 80px -40px var(--gold-glow); }
+  .venture:hover .venture__icon { transform: rotate(45deg); background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+}
+
 /* Skills — sticky stacking cards */
 .stack { display: grid; gap: 20px; }
 .skill { position: sticky; top: calc(var(--header-h) + 16px + var(--i) * 14px); }
@@ -848,7 +876,7 @@ ul, ol { padding: 0; list-style: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 
 /* ---------- RTL / Arabic ---------- */
-[dir="rtl"] :is(.title, .lead, .manifesto p, .hero__headline, .menu__text, .values li, .step h3, .contact__title, .marquee__group span, .links__value, .btn, .project__desc, .eyebrow, .mono, .label, .footer__row, .tags li, .skill p) { letter-spacing: 0; }
+[dir="rtl"] :is(.title, .lead, .manifesto p, .hero__headline, .menu__text, .values li, .step h3, .contact__title, .marquee__group span, .links__value, .btn, .project__desc, .venture__desc, .eyebrow, .mono, .label, .footer__row, .tags li, .skill p) { letter-spacing: 0; }
 [dir="rtl"] :is(.title, .hero__headline, .contact__title, .step h3, .manifesto p, .menu__text, .marquee__group span) em,
 [dir="rtl"] .marquee__band--dark .marquee__group span,
 [dir="rtl"] .menu__nav a:hover .menu__text { font-family: var(--sans); font-style: normal; font-weight: 800; }
