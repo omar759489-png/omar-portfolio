@@ -26,6 +26,10 @@ The site is a single bilingual page (English by default, Arabic via `?lang=ar`).
 - [Skillifly](https://skillifly.cloud/): A portfolio platform for video editors — reels, long-form work and client reviews in one link.
 - [Learnifly](https://learnifly.site/): A platform that gives Egyptian teachers a learning site under their own name — lessons, auto-graded exams and a report on every student.
 
+## Achievements
+
+- Second place at the Code To Cash Hackathon, held at Creativa Hub Port Said, with Skillifly. Prize: EGP 15,000.
+
 ## Journey
 
 1. Foundation (ongoing) — learning the fundamentals: programming, web technologies and structured problem solving.
@@ -42,7 +46,7 @@ The site is a single bilingual page (English by default, Arabic via `?lang=ar`).
 
 ## Pages
 
-- [Portfolio (English)](https://www.omar-mahmoud.site/): about, featured project, skills, journey and contact
+- [Portfolio (English)](https://www.omar-mahmoud.site/): about, projects, achievements, skills, journey and contact
 - [Portfolio (Arabic)](https://www.omar-mahmoud.site/?lang=ar): the same content in Arabic
 
 ## Optional

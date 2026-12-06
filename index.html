@@ -94,6 +94,7 @@
         "affiliation": { "@type": "EducationalOrganization", "name": "Faculty of Management Technology and Information Systems", "alternateName": "كلية تكنولوجيا الإدارة ونظم المعلومات", "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Port Said University", "alternateName": "جامعة بورسعيد" } },
         "knowsAbout": ["Software Engineering", "Artificial Intelligence", "Smart Tourism", "HTML", "CSS", "JavaScript", "C++", "Python", "Egyptian Cultural Heritage"],
         "knowsLanguage": ["en", "ar"],
+        "award": "Second place, Code To Cash Hackathon, Creativa Hub Port Said (with Skillifly)",
         "sameAs": [
           "https://www.linkedin.com/in/omar-mahmoud-a1434a398",
           "https://www.instagram.com/omar1231u2/",
@@ -211,6 +212,7 @@
     <nav class="header__nav" aria-label="Sections" data-i18n-aria="navAria">
       <a href="#about" data-nav="about" data-i18n="navAbout">About</a>
       <a href="#project" data-nav="project" data-i18n="navProject">Project</a>
+      <a href="#awards" data-nav="awards" data-i18n="navAwards">Awards</a>
       <a href="#skills" data-nav="skills" data-i18n="navSkills">Skills</a>
       <a href="#journey" data-nav="journey" data-i18n="navJourney">Journey</a>
       <a href="#contact" data-nav="contact" data-i18n="navContact">Contact</a>
@@ -241,6 +243,7 @@
     <div class="menu__preview" aria-hidden="true">
       <figure class="menu__preview-item" data-preview="about"><img src="assets/img/omar-profile.jpg" alt="" width="1254" height="1254" loading="lazy" decoding="async"></figure>
       <figure class="menu__preview-item" data-preview="project"><img src="assets/img/explore-misr-ai.jpg" alt="" width="1600" height="1600" loading="lazy" decoding="async"></figure>
+      <figure class="menu__preview-item" data-preview="awards"><img src="assets/img/code-to-cash-hackathon.jpg" alt="" width="960" height="1280" loading="lazy" decoding="async"></figure>
       <figure class="menu__preview-item menu__preview-item--type" data-preview="skills"><span>&lt;/&gt;</span></figure>
       <figure class="menu__preview-item menu__preview-item--type" data-preview="journey"><span>01→</span></figure>
       <figure class="menu__preview-item menu__preview-item--type" data-preview="contact"><span>@</span></figure>
@@ -249,9 +252,10 @@
       <ol>
         <li style="--i:0"><a href="#about" data-menu-link data-preview-for="about"><span class="menu__num mono">01</span><span class="menu__text" data-i18n="navAbout">About</span></a></li>
         <li style="--i:1"><a href="#project" data-menu-link data-preview-for="project"><span class="menu__num mono">02</span><span class="menu__text" data-i18n="navProject">Project</span></a></li>
-        <li style="--i:2"><a href="#skills" data-menu-link data-preview-for="skills"><span class="menu__num mono">03</span><span class="menu__text" data-i18n="navSkills">Skills</span></a></li>
-        <li style="--i:3"><a href="#journey" data-menu-link data-preview-for="journey"><span class="menu__num mono">04</span><span class="menu__text" data-i18n="navJourney">Journey</span></a></li>
-        <li style="--i:4"><a href="#contact" data-menu-link data-preview-for="contact"><span class="menu__num mono">05</span><span class="menu__text" data-i18n="navContact">Contact</span></a></li>
+        <li style="--i:2"><a href="#awards" data-menu-link data-preview-for="awards"><span class="menu__num mono">03</span><span class="menu__text" data-i18n="navAwards">Awards</span></a></li>
+        <li style="--i:3"><a href="#skills" data-menu-link data-preview-for="skills"><span class="menu__num mono">04</span><span class="menu__text" data-i18n="navSkills">Skills</span></a></li>
+        <li style="--i:4"><a href="#journey" data-menu-link data-preview-for="journey"><span class="menu__num mono">05</span><span class="menu__text" data-i18n="navJourney">Journey</span></a></li>
+        <li style="--i:5"><a href="#contact" data-menu-link data-preview-for="contact"><span class="menu__num mono">06</span><span class="menu__text" data-i18n="navContact">Contact</span></a></li>
       </ol>
     </nav>
     <div class="menu__foot">
@@ -425,12 +429,43 @@
       </div>
     </section>
 
+    <!-- Achievements -->
+    <section class="section awards" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="num">03</span><span class="slash">/</span><span data-i18n="awardsLabel">Achievements</span></p>
+            <h2 class="title" id="awards-title" data-split-words data-i18n="awardsTitle">Tested in <em>competition.</em></h2>
+          </div>
+          <p class="lead section-head__note" data-reveal data-i18n="awardsSub">Where an idea left the screen and stood in front of judges.</p>
+        </div>
+
+        <article class="award">
+          <div class="award__info">
+            <p class="eyebrow" data-reveal><span class="dot"></span><span data-i18n="awardKind">Hackathon</span></p>
+            <p class="award__rank" data-reveal data-i18n="awardRank">2<sup>nd</sup> <em>place</em></p>
+            <h3 class="award__name" data-reveal>Code To Cash Hackathon</h3>
+            <p class="award__desc" data-reveal data-i18n="awardDesc">Skillifly, the portfolio platform I co-founded, took second place and a 15,000 EGP prize at the Code To Cash Hackathon, held at Creativa Hub Port Said.</p>
+            <dl class="award__facts">
+              <div data-line><dt class="mono label" data-i18n="awardProjectLabel">Project</dt><dd>Skillifly</dd></div>
+              <div data-line><dt class="mono label" data-i18n="awardPlaceLabel">Held at</dt><dd data-i18n="awardPlace">Creativa Hub Port Said</dd></div>
+              <div data-line><dt class="mono label" data-i18n="awardPrizeLabel">Prize</dt><dd data-i18n="awardPrize">EGP 15,000</dd></div>
+            </dl>
+          </div>
+          <figure class="award__media" data-reveal>
+            <img src="assets/img/code-to-cash-hackathon.jpg" alt="Three people holding the second-place cheque awarded to Skillifly at the Code To Cash Hackathon, Creativa Hub Port Said" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption class="mono" dir="ltr"><span>Creativa Hub · Port Said</span><span>2nd place</span></figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
     <!-- Skills -->
     <section class="section skills" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow" data-reveal><span class="num">03</span><span class="slash">/</span><span data-i18n="skillsLabel">Tools in my toolkit</span></p>
+            <p class="eyebrow" data-reveal><span class="num">04</span><span class="slash">/</span><span data-i18n="skillsLabel">Tools in my toolkit</span></p>
             <h2 class="title" id="skills-title" data-split-words data-i18n="skillsTitle">Learning. Building. <em>Improving.</em></h2>
           </div>
           <p class="lead section-head__note" data-reveal data-i18n="skillsSub">A growing foundation — built one concept and one project at a time.</p>
@@ -491,7 +526,7 @@
       <div class="journey__pin">
         <div class="container section-head">
           <div>
-            <p class="eyebrow" data-reveal><span class="num">04</span><span class="slash">/</span><span data-i18n="journeyLabel">The journey</span></p>
+            <p class="eyebrow" data-reveal><span class="num">05</span><span class="slash">/</span><span data-i18n="journeyLabel">The journey</span></p>
             <h2 class="title" id="journey-title" data-split-words data-i18n="journeyTitle">Always in <em>progress.</em></h2>
           </div>
           <p class="lead section-head__note" data-reveal data-i18n="journeySub">Every step is part of the process: learn, experiment, reflect, repeat.</p>
@@ -531,7 +566,7 @@
     <!-- Contact -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <p class="eyebrow" data-reveal><span class="num">05</span><span class="slash">/</span><span data-i18n="contactLabel">Let's connect</span></p>
+        <p class="eyebrow" data-reveal><span class="num">06</span><span class="slash">/</span><span data-i18n="contactLabel">Let's connect</span></p>
         <h2 class="contact__title" id="contact-title" data-split-words data-i18n="contactTitle">Have an idea?<br><em>Let's talk.</em></h2>
         <div class="contact__grid">
           <p class="lead" data-reveal data-i18n="contactDesc">Interested in technology, collaboration, or building something meaningful? Send me a message — no forms, no extra steps.</p>

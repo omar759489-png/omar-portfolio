@@ -10,7 +10,7 @@ A static, no-build, bilingual (English / Arabic) portfolio. It is designed for p
 | --- | --- |
 | Semantic HTML5 (`header`, `nav`, `main`, `section`, `article`, `figure`, `footer`) | `index.html` |
 | Design tokens: colours, fonts, spacing and easing as CSS custom properties, with a light theme | top of `assets/css/style.css` |
-| Responsive layout with Flexbox and Grid, mobile-first, breakpoints at 375, 480, 600, 900, 1000, 1100, 1200 and 1280 px | the Breakpoints block at the end of `style.css` |
+| Responsive layout with Flexbox and Grid, mobile-first, breakpoints at 375, 480, 600, 900, 1000, 1180, 1200 and 1340 px | the Breakpoints block at the end of `style.css` |
 | CSS animations (`@keyframes pulse`, `spin`, `shine`, `grain`, `drift`, `cue`) and transitions | `style.css` |
 | Scroll and pointer animation, language and theme switching | `assets/js/main.js` |
 | WebGL living portrait (GLSL shaders and a small physics simulation) | `assets/js/face.js` |
@@ -78,7 +78,8 @@ On desktop the head grows up out of the photo frame and sits in front of the bad
 - **Hero:** the name is fitted to the screen width and its letters rise in a stagger. The photo opens with a clip-path reveal, a badge rotates, and the lines drift apart as you scroll.
 - **Marquee:** two crossing bands whose speed and direction follow your scroll.
 - **About:** the manifesto lights up word by word as you scroll, and the divider lines draw themselves in.
-- **Project:** the image opens up via clip-path, with parallax and popping tags.
+- **Project:** the image opens up via clip-path, with parallax and popping tags. Two link cards below it lead to Skillifly and Learnifly.
+- **Achievements:** the hackathon result beside its photo; the fact rows draw their divider lines in.
 - **Skills:** sticky cards stack and recede, and the progress bars fill.
 - **Journey:** on desktop it becomes a pinned horizontal scroll (mirrored in Arabic). On phones the cards stagger in.
 - **Contact and footer:** a magnetic WhatsApp button, rows that fill on hover, and the giant name rises letter by letter.
@@ -112,8 +113,8 @@ Motion is fully disabled for visitors with `prefers-reduced-motion`. Without Jav
 Everything in the header sits in one flex row, so nothing can overlap at any width:
 
 - Below 1000 px: logo, the controls (WOW mode, language, motion, theme) and the Menu button, which opens the fullscreen menu.
-- From 1000 px: the five section links join the bar. The WOW chip shows only its icon here to make room, and gets its label back at 1100 px.
-- From 1280 px: the Cairo clock appears next to the logo.
+- From 1000 px: the six section links join the bar, with tighter spacing. The WOW chip shows only its icon here to make room; the full spacing and the label come back at 1180 px.
+- From 1340 px: the Cairo clock appears next to the logo.
 
 The link of the section on screen is underlined and carries `aria-current`. This is done by an `IntersectionObserver` in `main.js` whose root is squeezed to a single line at 45% of the viewport height, so one section at most can match.
 
