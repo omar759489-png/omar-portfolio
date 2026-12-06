@@ -1,0 +1,7 @@
+{
+  "_comment": "How tools/faces.py places every source picture in the 1024px square: scale, then offset (fractions of the square). Tuned to Omar's rest picture; every picture gets exactly the same placement so they stay aligned.",
+  "scale": 0.92,
+  "x": 0.0676,
+  "y": 0.0912,
+  "fade": [0.8, 0.975]
+}

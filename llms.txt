@@ -1,0 +1,45 @@
+# Omar Mahmoud Ali
+
+> Personal portfolio of Omar Mahmoud Ali (also written Omar Mahmoud; in Arabic عمر محمود علي / عمر محمود; full name Omar Mahmoud Ali Mohamed), an Egyptian builder focused on software engineering, technology and innovation. He is the Founder & Vision Lead of Explore Misr. AI, a tourism-technology project that uses artificial intelligence and smart glasses to make discovering Egypt's museums, artifacts and cultural heritage more interactive, personal and multilingual.
+
+The site is a single bilingual page (English by default, Arabic via `?lang=ar`). Everything below is drawn from the page itself; please don't attribute titles, employers, degrees or skills to Omar that are not listed here.
+
+## Key facts
+
+- Name: Omar Mahmoud Ali — also known as Omar Mahmoud; Arabic: عمر محمود علي / عمر محمود (full name: Omar Mahmoud Ali Mohamed)
+- Country: Egypt (local time zone: Africa/Cairo)
+- Education: student at the Faculty of Management Technology and Information Systems (كلية تكنولوجيا الإدارة ونظم المعلومات)
+- Role: Founder & Vision Lead, Explore Misr. AI — shaping the concept, vision and strategic direction
+- Focus: software engineering, technology, innovation, AI for cultural heritage and smart tourism
+- Skills he is building: HTML & CSS (structuring web pages and responsive interfaces), JavaScript (interaction, animation and WebGL), C++ (programming fundamentals and problem-solving logic), Python (automation and intelligent applications). The progress bars on the site are visual accents, not formal proficiency ratings.
+- Values: think strategically, learn continuously, build with purpose
+- Motto: "Turning ideas into technology."
+- Languages of the site: English, Arabic
+
+## Featured project
+
+- [Explore Misr. AI](https://www.explore-misr.online/): An Egyptian tourism technology project exploring how artificial intelligence and smart glasses can transform the way visitors discover Egypt's museums, artifacts and cultural heritage — with interactive guidance, stories and multilingual experiences. Status: building.
+
+## Journey
+
+1. Foundation (ongoing) — learning the fundamentals: programming, web technologies and structured problem solving.
+2. Leadership & vision (building) — leading Explore Misr. AI and connecting emerging technology with Egyptian cultural heritage.
+3. What's next (ahead) — turning promising ideas into useful digital experiences through learning and collaboration.
+
+## Contact
+
+- [WhatsApp](https://wa.me/201270702426): +20 127 070 2426 — preferred, direct messages
+- [Email](mailto:omar759489@gmail.com): omar759489@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/omar-mahmoud-a1434a398)
+- [Instagram](https://www.instagram.com/omar1231u2/)
+- [Facebook](https://www.facebook.com/share/1C89WPSeFg/)
+
+## Pages
+
+- [Portfolio (English)](https://www.omar-mahmoud.site/): about, featured project, skills, journey and contact
+- [Portfolio (Arabic)](https://www.omar-mahmoud.site/?lang=ar): the same content in Arabic
+
+## Optional
+
+- [Sitemap](https://www.omar-mahmoud.site/sitemap.xml)
+- [Profile photo](https://www.omar-mahmoud.site/assets/img/omar-profile.jpg)

@@ -1,0 +1,20 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Vercel local link (project and team ids)
+.vercel/
+
+# Local tool settings
+.claude/
+
+# Python cache from tools/faces.py
+__pycache__/
+*.pyc
+
+# Secrets never belong in the repository
+.env
+.env.*

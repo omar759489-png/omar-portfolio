@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Plain-text summary for language models: https://www.omar-mahmoud.site/llms.txt
+Sitemap: https://www.omar-mahmoud.site/sitemap.xml
